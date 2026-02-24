@@ -1,0 +1,1 @@
+Feature: Adicionar sugestões de prompts para gerar capítulos temáticos do e-book.
